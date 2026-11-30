@@ -409,7 +409,7 @@ a {
 .image-city {
     background-image:
         linear-gradient(rgba(8,13,23,0.2), rgba(8,13,23,0.6)),
-        url("../images/luxembourg-city.jpg");
+        url("../images/luxembourg.webp");
 }
 
 .location-tag {
