@@ -1,9 +1,36 @@
 <?php
+
+require_once "includes/db.php";
+
 $pageTitle = "Locations";
+
+$sql = "
+    SELECT
+        Location.pk_location,
+        Location.name,
+        Location.description,
+        Location.photoPath,
+        COUNT(DISTINCT Station.pk_station) AS stationCount,
+        COUNT(Port.pk_port) AS portCount
+    FROM Location
+    LEFT JOIN Station
+        ON Station.fk_location_isInstalledAt = Location.pk_location
+    LEFT JOIN Port
+        ON Port.fk_station_belongsTo = Station.pk_station
+    GROUP BY
+        Location.pk_location,
+        Location.name,
+        Location.description,
+        Location.photoPath
+    ORDER BY Location.name
+";
+
+$result = $conn->query($sql);
+
 include "includes/header.php";
 ?>
 
-<section class="page-header section">
+<section class="section page-header">
 
     <span class="section-label">PIF NETWORK</span>
 
@@ -20,89 +47,42 @@ include "includes/header.php";
 
     <div class="locations-grid">
 
-        <div class="location-card">
+        <?php while ($location = $result->fetch_assoc()): ?>
 
-            <div class="location-image image-belval">
-                <span class="location-tag">Shopping</span>
-            </div>
+            <div class="location-card">
 
-            <div class="location-info">
-
-                <h3>Naturata Esch-Belval</h3>
-
-                <p>
-                    Organic supermarket in the Belval area.
-                    Find convenient charging while shopping.
-                </p>
-
-                <div class="location-meta">
-                    <span>📍 Esch-Belval</span>
-                    <span>⚡ 2 stations</span>
+                <div
+                    class="location-image"
+                    style="background-image:
+                    linear-gradient(rgba(8,13,23,0.2), rgba(8,13,23,0.6)),
+                    url('<?= htmlspecialchars($location["photoPath"]) ?>')">
+                    <span class="location-tag">Charging location</span>
                 </div>
 
-                <a href="location.php?id=1" class="btn btn-primary location-button">
-                    View stations →
-                </a>
+                <div class="location-info">
 
-            </div>
+                    <h3><?= htmlspecialchars($location["name"]) ?></h3>
 
-        </div>
+                    <p>
+                        <?= htmlspecialchars($location["description"]) ?>
+                    </p>
 
-        <div class="location-card">
+                    <div class="location-meta">
+                        <span>⚡ <?= $location["stationCount"] ?> stations</span>
+                        <span>🔌 <?= $location["portCount"] ?> ports</span>
+                    </div>
 
-            <div class="location-image image-airport">
-                <span class="location-tag">Transport</span>
-            </div>
+                    <a
+                        href="location.php?id=<?= $location["pk_location"] ?>"
+                        class="btn btn-primary location-button">
+                        View stations →
+                    </a>
 
-            <div class="location-info">
-
-                <h3>Luxembourg Airport</h3>
-
-                <p>
-                    Charge your device while waiting for your flight
-                    or meeting someone.
-                </p>
-
-                <div class="location-meta">
-                    <span>📍 Findel</span>
-                    <span>⚡ 2 stations</span>
                 </div>
 
-                <a href="location.php?id=2" class="btn btn-primary location-button">
-                    View stations →
-                </a>
-
             </div>
 
-        </div>
-
-        <div class="location-card">
-
-            <div class="location-image image-city">
-                <span class="location-tag">City</span>
-            </div>
-
-            <div class="location-info">
-
-                <h3>Luxembourg City</h3>
-
-                <p>
-                    A convenient charging point for people
-                    exploring the city.
-                </p>
-
-                <div class="location-meta">
-                    <span>📍 Luxembourg</span>
-                    <span>⚡ 1 station</span>
-                </div>
-
-                <a href="location.php?id=3" class="btn btn-primary location-button">
-                    View stations →
-                </a>
-
-            </div>
-
-        </div>
+        <?php endwhile; ?>
 
     </div>
 

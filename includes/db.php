@@ -1,8 +1,8 @@
 <?php
 
 $host = "localhost";
-$username = "root";
-$password = "";
+$username = "almig915";
+$password = "1234";
 $database = "almig915_pifdb";
 
 $conn = new mysqli($host, $username, $password, $database);

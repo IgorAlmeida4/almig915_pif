@@ -397,19 +397,19 @@ a {
 .image-belval {
   background-image:
     linear-gradient(rgba(8, 13, 23, 0.2), rgba(8, 13, 23, 0.6)),
-    url("../images/belval.jpg");
+    url("../images/belval.png");
 }
 
 .image-airport {
   background-image:
     linear-gradient(rgba(8, 13, 23, 0.2), rgba(8, 13, 23, 0.6)),
-    url("../images/airport.jpg");
+    url("../images/airport.png");
 }
 
 .image-city {
   background-image:
     linear-gradient(rgba(8, 13, 23, 0.2), rgba(8, 13, 23, 0.6)),
-    url("../images/luxembourg.webp");
+    url("../images/luxembourg.png");
 }
 
 .location-tag {
@@ -638,322 +638,318 @@ a {
 /* PAGE HEADERS */
 
 .back-link {
-    display: inline-block;
-    color: var(--text);
-    margin-bottom: 30px;
-    font-size: 14px;
+  display: inline-block;
+  color: var(--text);
+  margin-bottom: 30px;
+  font-size: 14px;
 }
 
 .back-link:hover {
-    color: var(--green);
+  color: var(--green);
 }
 
 .location-meta-header,
 .station-location-header {
-    display: flex;
-    gap: 25px;
-    flex-wrap: wrap;
-    margin-top: 25px;
-    color: var(--text);
-    font-size: 14px;
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+  color: var(--text);
+  font-size: 14px;
 }
 
 /* STATION CARDS */
 
 .stations-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
 }
 
 .station-card {
-    display: flex;
-    gap: 25px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 15px;
-    padding: 25px;
-    transition: 0.2s;
+  display: flex;
+  gap: 25px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 25px;
+  transition: 0.2s;
 }
 
 .station-card:hover {
-    border-color: rgba(163,255,92,0.3);
-    transform: translateY(-3px);
+  border-color: rgba(163, 255, 92, 0.3);
+  transform: translateY(-3px);
 }
 
 .station-card-icon {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-width: 65px;
-    height: 65px;
-    background: rgba(163,255,92,0.08);
-    border: 1px solid rgba(163,255,92,0.2);
-    border-radius: 12px;
-    font-size: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 65px;
+  height: 65px;
+  background: rgba(163, 255, 92, 0.08);
+  border: 1px solid rgba(163, 255, 92, 0.2);
+  border-radius: 12px;
+  font-size: 30px;
 }
 
 .station-card-info {
-    flex: 1;
+  flex: 1;
 }
 
 .station-tag {
-    color: var(--green);
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
 }
 
 .station-card h3 {
-    margin: 12px 0;
+  margin: 12px 0;
 }
 
 .station-card-info > p {
-    color: var(--text);
-    font-size: 14px;
-    line-height: 1.7;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.7;
 }
 
 .station-meta {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-    color: var(--text);
-    font-size: 12px;
-    margin: 20px 0;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  color: var(--text);
+  font-size: 12px;
+  margin: 20px 0;
 }
 
 .station-meta span:last-child {
-    color: var(--green);
+  color: var(--green);
 }
 
 .station-button {
-    width: 100%;
+  width: 100%;
 }
 
 /* STATION SUMMARY */
 
 .station-status-summary {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-    margin-bottom: 60px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 60px;
 }
 
 .summary-card {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    padding: 25px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 25px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
 }
 
 .summary-icon {
-    font-size: 30px;
+  font-size: 30px;
 }
 
 .summary-card h2 {
-    font-size: 28px;
-    margin-bottom: 5px;
+  font-size: 28px;
+  margin-bottom: 5px;
 }
 
 .summary-card p {
-    font-size: 13px;
-    color: var(--text);
+  font-size: 13px;
+  color: var(--text);
 }
 
 .available-summary h2 {
-    color: var(--green);
+  color: var(--green);
 }
 
 .occupied-summary h2 {
-    color: #ff7777;
+  color: #ff7777;
 }
 
 /* PORT CARDS */
 
 .ports-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
 .port-card {
-    padding: 25px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 15px;
-    transition: 0.2s;
+  padding: 25px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  transition: 0.2s;
 }
 
 .port-card.available {
-    border-color: rgba(163,255,92,0.18);
+  border-color: rgba(163, 255, 92, 0.18);
 }
 
 .port-card.occupied {
-    border-color: rgba(255,119,119,0.18);
+  border-color: rgba(255, 119, 119, 0.18);
 }
 
 .port-card.available:hover {
-    border-color: var(--green);
-    transform: translateY(-3px);
+  border-color: var(--green);
+  transform: translateY(-3px);
 }
 
 .port-card-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .port-number {
-    font-size: 12px;
-    color: var(--text);
-    letter-spacing: 1px;
-    font-weight: 700;
+  font-size: 12px;
+  color: var(--text);
+  letter-spacing: 1px;
+  font-weight: 700;
 }
 
 .port-status-dot {
-    height: 10px;
-    width: 10px;
-    border-radius: 50%;
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
 }
 
 .port-card.available .port-status-dot {
-    background: var(--green);
-    box-shadow: 0 0 10px rgba(163,255,92,0.4);
+  background: var(--green);
+  box-shadow: 0 0 10px rgba(163, 255, 92, 0.4);
 }
 
 .port-card.occupied .port-status-dot {
-    background: #ff7777;
-    box-shadow: 0 0 10px rgba(255,119,119,0.4);
+  background: #ff7777;
+  box-shadow: 0 0 10px rgba(255, 119, 119, 0.4);
 }
 
 .port-card-icon {
-    font-size: 35px;
-    margin: 25px 0;
+  font-size: 35px;
+  margin: 25px 0;
 }
 
 .port-card h3 {
-    margin-bottom: 10px;
+  margin-bottom: 10px;
 }
 
 .port-status-text {
-    font-size: 14px;
-    margin-bottom: 20px;
+  font-size: 14px;
+  margin-bottom: 20px;
 }
 
 .port-card.available .port-status-text {
-    color: var(--green);
+  color: var(--green);
 }
 
 .port-card.occupied .port-status-text {
-    color: #ff7777;
+  color: #ff7777;
 }
 
 .port-action {
-    display: block;
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--green);
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--green);
 }
 
 .port-action.disabled {
-    color: var(--text);
+  color: var(--text);
 }
 
 /* PORT LEGEND */
 
 .port-legend {
-    display: flex;
-    gap: 25px;
-    margin-top: 30px;
-    color: var(--text);
-    font-size: 13px;
+  display: flex;
+  gap: 25px;
+  margin-top: 30px;
+  color: var(--text);
+  font-size: 13px;
 }
 
 .port-legend > div {
-    display: flex;
-    align-items: center;
-    gap: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .legend-dot {
-    width: 9px;
-    height: 9px;
-    border-radius: 50%;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
 }
 
 .available-dot {
-    background: var(--green);
+  background: var(--green);
 }
 
 .occupied-dot {
-    background: #ff7777;
+  background: #ff7777;
 }
 
 /* ERRORS */
 
 .error-page {
-    text-align: center;
-    padding-top: 120px;
-    padding-bottom: 120px;
+  text-align: center;
+  padding-top: 120px;
+  padding-bottom: 120px;
 }
 
 .error-page h1 {
-    margin-bottom: 20px;
+  margin-bottom: 20px;
 }
 
 .error-page p {
-    color: var(--text);
-    margin-bottom: 30px;
+  color: var(--text);
+  margin-bottom: 30px;
 }
 
 /* RESPONSIVE STATION PAGES */
 
 @media (max-width: 900px) {
+  .stations-grid {
+    grid-template-columns: 1fr;
+  }
 
-    .stations-grid {
-        grid-template-columns: 1fr;
-    }
+  .ports-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 
-    .ports-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .station-status-summary {
-        grid-template-columns: 1fr;
-    }
-
+  .station-status-summary {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 600px) {
+  .station-card {
+    flex-direction: column;
+  }
 
-    .station-card {
-        flex-direction: column;
-    }
+  .station-card-icon {
+    width: 65px;
+  }
 
-    .station-card-icon {
-        width: 65px;
-    }
+  .ports-grid {
+    grid-template-columns: 1fr;
+  }
 
-    .ports-grid {
-        grid-template-columns: 1fr;
-    }
+  .station-status-summary {
+    gap: 10px;
+  }
 
-    .station-status-summary {
-        gap: 10px;
-    }
+  .summary-card {
+    padding: 20px;
+  }
 
-    .summary-card {
-        padding: 20px;
-    }
-
-    .location-meta-header,
-    .station-location-header {
-        flex-direction: column;
-        gap: 12px;
-    }
-
+  .location-meta-header,
+  .station-location-header {
+    flex-direction: column;
+    gap: 12px;
+  }
 }

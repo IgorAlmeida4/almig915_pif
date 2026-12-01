@@ -203,8 +203,7 @@ include "includes/header.php";
 
                         <a
                             href="login.php"
-                            class="port-action"
-                        >
+                            class="port-action">
                             Log in to activate →
                         </a>
 

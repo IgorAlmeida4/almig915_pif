@@ -133,8 +133,7 @@ include "includes/header.php";
 
                         <a
                             href="station.php?id=<?= $stationId ?>"
-                            class="btn btn-primary station-button"
-                        >
+                            class="btn btn-primary station-button">
                             View port status →
                         </a>
 
