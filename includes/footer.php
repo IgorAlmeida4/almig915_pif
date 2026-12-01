@@ -15,7 +15,11 @@
             <a href="index.php">Home</a>
             <a href="locations.php">Locations</a>
             <a href="status.php">Live Status</a>
-            <a href="login.php">Login</a>
+            <?php if (isLoggedIn()): ?>
+                <a href="dashboard.php">Dashboard</a>
+            <?php else: ?>
+                <a href="login.php">Login</a>
+            <?php endif; ?>
         </div>
     </div>
 

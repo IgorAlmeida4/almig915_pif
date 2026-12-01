@@ -26,10 +26,11 @@ include "includes/header.php";
             <a href="locations.php" class="btn btn-primary btn-large">
                 Find a station →
             </a>
-
-            <a href="register.php" class="btn btn-outline btn-large">
-                Create account
-            </a>
+            <?php if (!isLoggedIn()): ?>
+                <a href="register.php" class="btn btn-outline btn-large">
+                    Create account
+                </a>
+            <?php endif; ?>
         </div>
 
         <div class="hero-features">
@@ -184,18 +185,17 @@ include "includes/header.php";
 
 </section>
 
+<?php if (!isLoggedIn()): ?>
 <section class="cta-section">
-
     <div>
         <span class="section-label">READY TO GET STARTED?</span>
         <h2>Your next charge is just a few clicks away.</h2>
         <p>Create an account and start using PIF charging stations.</p>
     </div>
-
     <a href="register.php" class="btn btn-primary btn-large">
         Create your account →
     </a>
-
 </section>
+<?php endif; ?>
 
 <?php include "includes/footer.php"; ?>

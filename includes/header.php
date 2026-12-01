@@ -1,6 +1,9 @@
 <?php
+require_once __DIR__ . "/auth.php";
+
 $pageTitle = $pageTitle ?? "Power In the Field";
 $currentPage = basename($_SERVER["PHP_SELF"]);
+
 ?>
 
 <!DOCTYPE html>
@@ -30,8 +33,13 @@ $currentPage = basename($_SERVER["PHP_SELF"]);
         </nav>
 
         <div class="nav-buttons">
-            <a href="login.php" class="btn btn-outline">Log in</a>
-            <a href="register.php" class="btn btn-primary">Get started</a>
+            <?php if (isLoggedIn()): ?>
+                <a href="dashboard.php" class="btn btn-outline">Dashboard</a>
+                <a href="logout.php" class="btn btn-primary">Log out</a>
+            <?php else: ?>
+                <a href="login.php" class="btn btn-outline">Log in</a>
+                <a href="register.php" class="btn btn-primary">Get started</a>
+            <?php endif; ?>
         </div>
 
         <button class="menu-toggle" id="menuToggle">☰</button>

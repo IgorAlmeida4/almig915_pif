@@ -19,7 +19,7 @@ VALUES
         1,
         'Luxembourg Airport',
         'Airport in Luxembourg',
-        'images/locations/lux-airport.jpg',
+        'assets/images/airport.png',
         49.623300,
         6.204400
     ),
@@ -27,7 +27,7 @@ VALUES
         2,
         'Luxembourg Gare Central',
         'Main railway station of Luxembourg City',
-        'images/locations/luxembourg-central-station.jpg',
+        'assets/images/gare.png',
         49.600400,
         6.133900
     );
